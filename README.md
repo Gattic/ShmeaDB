@@ -1,4 +1,4 @@
-# shmea v0.59
+# shmea v0.60
 
 ## Website
 http://shmea-db.com/
